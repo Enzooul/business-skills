@@ -55,5 +55,17 @@ Roteadores: `chief-of-staff` (encaminha para o conselheiro certo ou convoca reun
 | "reunião com investidores/conselho" | `board-prep`, `board-deck-builder` |
 | "cultura", "valores" | `culture-architect` |
 | "estou sobrecarregado como fundador", "delegar" | `founder-coach` |
+| "captar investimento para a startup", "rodada seed" (porta de entrada) | pacote `seed-*`, na ordem abaixo |
+| "pontos fracos dos concorrentes" (avaliações da App Store) | `seed-scout` |
+| "tamanho do mercado", "TAM/SAM/SOM" | `seed-market` |
+| "modelo financeiro de 36 meses", "runway", "break-even" | `seed-model` |
+| "plano de negócios" | `seed-plan`; deck de 10 slides: `seed-deck` |
+| "quais investidores procurar?" | `seed-investors` |
+| "e-mails para investidores", "follow-up", "marcar a reunião" | `seed-closer` (nunca envia sem o "sim") |
+| "me prepara para a reunião com o investidor" | `seed-coach` |
+| "lê esse SAFE/term sheet", "diluição" | `seed-terms` (não substitui advogado) |
+| "data room" | `seed-dataroom`; atualização mensal para investidores: `seed-updates` |
 
 Muitas skills foram pensadas para startups de software (SaaS B2B); adapte números e exemplos ao negócio do usuário.
+
+O pacote `seed-*` vem de github.com/Jakeschincariol/seed-skill (MIT, commit fde8895; licença e README em `docs/seed-skill/`). Ordem: scout → market → model → plan → deck; investors → closer → coach; terms → dataroom; updates todo mês. Tudo é gravado numa pasta `seed/` do projeto: salve-a dentro deste repositório para não perder. Foi feito para startups dos EUA (SEC, App Store dos EUA, CAN-SPAM): adapte ao caso do usuário. O `seed-investors` exige nome e e-mail em `seed/config.json` (`sec_user_agent`) para a SEC: peça ao usuário, nunca preencha sozinho. O `seed-closer` só envia e-mail pelo conector do Gmail, depois do "sim" do usuário para aquele lote exato, nunca em tarefa agendada.
